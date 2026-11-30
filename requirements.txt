@@ -4,9 +4,9 @@ aiosignal==1.4.0
 async-timeout==5.0.1
 attrs==26.1.0
 build==1.6.1
-certifi==2026.10.23
+certifi==2026.11.20
 cffi==2.1.1
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
 cryptography==50.0.2
 docutils==0.23
 frozenlist==1.8.0
@@ -23,7 +23,7 @@ more-itertools==11.2.1
 multidict==7.2.1
 nextcord==3.2.0
 nh3==0.3.8
-packaging==26.3
+packaging==26.4
 pkginfo==2.0
 propcache==0.5.4
 pycparser==3.12
