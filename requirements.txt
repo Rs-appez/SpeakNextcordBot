@@ -8,7 +8,7 @@ certifi==2026.11.20
 cffi==2.1.1
 charset-normalizer==3.5.3
 cryptography==51.0.1
-docutils==0.23.1
+docutils==0.23.2
 frozenlist==1.8.0
 idna==3.22
 importlib_metadata==10.2.0
@@ -17,10 +17,10 @@ jaraco.context==6.1.2
 jaraco.functools==4.6.0
 jeepney==0.9.0
 keyring==25.7.0
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
 mdurl==0.1.2
 more-itertools==11.2.1
-multidict==7.2.1
+multidict==7.3.0
 nextcord==3.2.0
 nh3==0.3.8
 packaging==26.4
@@ -40,6 +40,6 @@ setuptools==84.2.1
 tomli==2.5.0
 twine==7.0.0
 typing_extensions==4.16.0
-urllib3==2.8.0
+urllib3==2.8.1
 yarl==1.25.1
 zipp==4.1.2
